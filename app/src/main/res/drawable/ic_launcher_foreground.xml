@@ -1,0 +1,13 @@
+<!-- Botão de play com uma seta de download por baixo, no centro da área segura de 66dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M45,33 L45,61 L68,47 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,68 h32 a3,3 0 0 1 0,6 h-32 a3,3 0 0 1 0,-6 Z" />
+</vector>
